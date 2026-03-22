@@ -1,7 +1,3 @@
-**📑 Estruturas de Decisão**
-
----
-
 **Estruturas de Decisão (if, elif, else)**
 
 A lógica de programação depende de "tomar caminhos" diferentes baseados em condições.
