@@ -1,7 +1,3 @@
-**📑 Conceitos Básicos e Matemática**
-
----
-
 Nesta etapa, foquei em entender como o computador armazena informações e processa cálculos simples.
 
 
