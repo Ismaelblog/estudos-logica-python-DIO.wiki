@@ -1,10 +1,12 @@
 # 📑 Estruturas de Decisão
 
-### Estruturas de Decisão (if, elif, else)
+**Estruturas de Decisão (if, elif, else)**
 
 A lógica de programação depende de "tomar caminhos" diferentes baseados em condições.
 
-### 💡Lógica Aplicada:
+---
+
+**💡Lógica Aplicada:**
 
 No exercício de verificar números, utilizei a seguinte estrutura:
 
