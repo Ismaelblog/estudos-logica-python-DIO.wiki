@@ -1,5 +1,3 @@
-# 📑 Manipulação de Dados e Listas
-
 **Manipulação de Dados e Listas**
 Este foi o tópico mais avançado até agora, onde lidei com múltiplos valores ao mesmo tempo.
 
