@@ -1,4 +1,4 @@
-## 📖 Navegação
+**📖 Navegação**
 
 [[1 ‐ Introdução a Lógica de Programação de Python]]
 
@@ -8,4 +8,4 @@
 
 [[4 ‐ Laços de Repetição]]
 
-[[5 - Manipulação de Dados e Listas]]
+[[5 ‐ Manipulação de Dados e Listas]]
