@@ -1,5 +1,3 @@
-# 📑 Laços de Repetição (Loops)
-
 **Laços de Repetição (for e while)**
 
 Os laços de repetição permitem que um bloco de código seja executado várias vezes até que uma condição seja satisfeita. No Python, os dois principais são o for (quando sabemos o limite) e o while (enquanto algo for verdade).
