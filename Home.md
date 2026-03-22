@@ -6,6 +6,6 @@
 
 [[3 ‐ Estruturas de Decisão]]
 
-[[4 - Laços de Repetição]]
+[[4 ‐ Laços de Repetição]]
 
 [[5 - Manipulação de Dados e Listas]]
