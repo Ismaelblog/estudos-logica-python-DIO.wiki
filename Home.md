@@ -2,7 +2,7 @@
 
 [[1 ‐ Introdução a Lógica de Programação de Python]]
 
-[[2 - Conceitos Básicos e Matemática]]
+[[2 ‐ Conceitos Básicos e Matemática]]
 
 [[3 - Estruturas de Decisão]]
 
