@@ -4,7 +4,7 @@
 
 [[2 ‐ Conceitos Básicos e Matemática]]
 
-[[3 - Estruturas de Decisão]]
+[[3 ‐ Estruturas de Decisão]]
 
 [[4 - Laços de Repetição]]
 
