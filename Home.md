@@ -1,9 +1,11 @@
 ## 📖 Navegação
 
-[[Conceitos Básicos e Matemática]]
+[[1 ‐ Introdução a Lógica de Programação de Python]]
 
-[[Estruturas de Decisão]]
+[[2 - Conceitos Básicos e Matemática]]
 
-[[Laços de Repetição]]
+[[3 - Estruturas de Decisão]]
 
-[[Manipulação de Dados e Listas]]
+[[4 - Laços de Repetição]]
+
+[[5 - Manipulação de Dados e Listas]]
