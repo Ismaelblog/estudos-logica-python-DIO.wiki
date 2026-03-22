@@ -1,4 +1,6 @@
-# Bem-vindo à Wiki de Lógica com Python 🐍
+**Bem-vindo à Wiki de Lógica com Python 🐍**
+
+---
 
 Esta Wiki serve como um diário de bordo dos meus estudos de programação. Aqui, documento não apenas o código, mas o raciocínio por trás de cada solução.
 
